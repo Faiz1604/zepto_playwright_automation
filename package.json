@@ -1,0 +1,16 @@
+{
+  "name": "zepto-playwright-tests",
+  "version": "1.0.0",
+  "description": "Zepto e-commerce testing with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

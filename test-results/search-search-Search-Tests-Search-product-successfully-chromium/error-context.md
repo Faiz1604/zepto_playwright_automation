@@ -1,0 +1,291 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - banner [ref=e7]:
+        - generic [ref=e8]:
+          - link "Zepto Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - button "Select Location" [ref=e11] [cursor=pointer]:
+            - heading "Select Location" [level=3] [ref=e12]
+            - img [ref=e13]
+          - generic [ref=e17]:
+            - img [ref=e18]
+            - combobox "Search" [active] [ref=e21]: boo
+            - generic [ref=e22]: Search
+          - button "login" [ref=e25] [cursor=pointer]:
+            - generic [ref=e26]:
+              - img [ref=e27]
+              - generic [ref=e31]: login
+          - generic [ref=e33]:
+            - button "Cart" [ref=e35] [cursor=pointer]:
+              - img [ref=e36]
+              - generic [ref=e40]: Cart
+            - tooltip "Your cart is empty" [ref=e41]: Your cart is empty
+      - generic [ref=e44]:
+        - link "paan-corner-banner" [ref=e45] [cursor=pointer]:
+          - /url: /cn/paan-corner/cigarettes/cid/cd50825e-baf8-47fe-9abc-ed9556122a9a/scid/5bcbee47-7c83-4279-80f0-7ecc068496df
+          - img "paan-corner-banner" [ref=e46]
+        - generic [ref=e47]:
+          - link "McCain French Fries | Crispy & Ready to Cook ADD ₹87 ₹117 ₹30 OFF McCain French Fries | Crispy & Ready to Cook 1 pack (420 g)" [ref=e48] [cursor=pointer]:
+            - /url: /pn/mccain-french-fries-crispy-ready-to-cook/pvid/cefb066b-c0f5-4a09-abc8-683f67daf141
+            - generic [ref=e49]:
+              - generic [ref=e51]:
+                - img "McCain French Fries | Crispy & Ready to Cook" [ref=e52]
+                - button "ADD" [ref=e53]
+              - generic [ref=e54]:
+                - generic [ref=e55]: ₹87
+                - generic [ref=e56]: ₹117
+              - generic [ref=e58]:
+                - generic [ref=e59]: ₹30
+                - generic [ref=e60]: "OFF"
+              - generic [ref=e62]: McCain French Fries | Crispy & Ready to Cook
+              - generic [ref=e63]: 1 pack (420 g)
+          - link "Mccain Airfryer French Fries | Crispy Snack ADD ₹93 ₹149 ₹56 OFF Mccain Airfryer French Fries | Crispy Snack 1 pack (420 g)" [ref=e64] [cursor=pointer]:
+            - /url: /pn/mccain-airfryer-french-fries-crispy-snack/pvid/deff06b2-7c3a-44ef-b546-64df60dd80ee
+            - generic [ref=e65]:
+              - generic [ref=e67]:
+                - img "Mccain Airfryer French Fries | Crispy Snack" [ref=e68]
+                - button "ADD" [ref=e69]
+              - generic [ref=e70]:
+                - generic [ref=e71]: ₹93
+                - generic [ref=e72]: ₹149
+              - generic [ref=e74]:
+                - generic [ref=e75]: ₹56
+                - generic [ref=e76]: "OFF"
+              - generic [ref=e78]: Mccain Airfryer French Fries | Crispy Snack
+              - generic [ref=e79]: 1 pack (420 g)
+          - link "McCain Smiles | Crispy Potato Snacks | No Added Preservatives ADD ₹112 ₹150 ₹38 OFF McCain Smiles | Crispy Potato Snacks | No Added Preservatives 1 pack (415 g)" [ref=e80] [cursor=pointer]:
+            - /url: /pn/mccain-smiles-crispy-potato-snacks-no-added-preservatives/pvid/581b568c-738f-4d74-a46a-12fb2926cf3f
+            - generic [ref=e81]:
+              - generic [ref=e83]:
+                - img "McCain Smiles | Crispy Potato Snacks | No Added Preservatives" [ref=e84]
+                - button "ADD" [ref=e85]
+              - generic [ref=e86]:
+                - generic [ref=e87]: ₹112
+                - generic [ref=e88]: ₹150
+              - generic [ref=e90]:
+                - generic [ref=e91]: ₹38
+                - generic [ref=e92]: "OFF"
+              - generic [ref=e94]: McCain Smiles | Crispy Potato Snacks | No Added Preservatives
+              - generic [ref=e95]: 1 pack (415 g)
+          - link "McCain Cheese Pizza Mini Samosa | Crispy Snack ADD ₹95 ₹155 ₹60 OFF McCain Cheese Pizza Mini Samosa | Crispy Snack 1 pack (240 g)" [ref=e96] [cursor=pointer]:
+            - /url: /pn/mccain-cheese-pizza-mini-samosa-crispy-snack/pvid/e04a53be-0ff1-46c7-9f9e-f905890c1a40
+            - generic [ref=e97]:
+              - generic [ref=e99]:
+                - img "McCain Cheese Pizza Mini Samosa | Crispy Snack" [ref=e100]
+                - button "ADD" [ref=e101]
+              - generic [ref=e102]:
+                - generic [ref=e103]: ₹95
+                - generic [ref=e104]: ₹155
+              - generic [ref=e106]:
+                - generic [ref=e107]: ₹60
+                - generic [ref=e108]: "OFF"
+              - generic [ref=e110]: McCain Cheese Pizza Mini Samosa | Crispy Snack
+              - generic [ref=e111]: 1 pack (240 g)
+          - link "McCain Aloo Tikki | Frozen Ready To Cook Potato Snack ADD ₹99 ₹130 ₹31 OFF McCain Aloo Tikki | Frozen Ready To Cook Potato Snack 1 pack (400 g)" [ref=e112] [cursor=pointer]:
+            - /url: /pn/mccain-aloo-tikki-frozen-ready-to-cook-potato-snack/pvid/13d88580-0eb7-47e3-bfe3-e437e7cbcb4a
+            - generic [ref=e113]:
+              - generic [ref=e115]:
+                - img "McCain Aloo Tikki | Frozen Ready To Cook Potato Snack" [ref=e116]
+                - button "ADD" [ref=e117]
+              - generic [ref=e118]:
+                - generic [ref=e119]: ₹99
+                - generic [ref=e120]: ₹130
+              - generic [ref=e122]:
+                - generic [ref=e123]: ₹31
+                - generic [ref=e124]: "OFF"
+              - generic [ref=e126]: McCain Aloo Tikki | Frozen Ready To Cook Potato Snack
+              - generic [ref=e127]: 1 pack (400 g)
+          - link "McCain Veggie Burger Patty | Ready To Cook ADD ₹115 ₹150 ₹35 OFF McCain Veggie Burger Patty | Ready To Cook 1 pack (360 g)" [ref=e128] [cursor=pointer]:
+            - /url: /pn/mccain-veggie-burger-patty-ready-to-cook/pvid/ef653983-be9e-495c-bcb1-96c369e8670e
+            - generic [ref=e129]:
+              - generic [ref=e131]:
+                - img "McCain Veggie Burger Patty | Ready To Cook" [ref=e132]
+                - button "ADD" [ref=e133]
+              - generic [ref=e134]:
+                - generic [ref=e135]: ₹115
+                - generic [ref=e136]: ₹150
+              - generic [ref=e138]:
+                - generic [ref=e139]: ₹35
+                - generic [ref=e140]: "OFF"
+              - generic [ref=e142]: McCain Veggie Burger Patty | Ready To Cook
+              - generic [ref=e143]: 1 pack (360 g)
+        - generic [ref=e144]:
+          - link "McCain Veggie Fingers | Frozen Ready To Cook Snack ADD ₹102 ₹175 ₹73 OFF McCain Veggie Fingers | Frozen Ready To Cook Snack 1 pack (400 g)" [ref=e145] [cursor=pointer]:
+            - /url: /pn/mccain-veggie-fingers-frozen-ready-to-cook-snack/pvid/ea0fdaaa-049d-40dc-b107-b496b7c27d7f
+            - generic [ref=e146]:
+              - generic [ref=e148]:
+                - img "McCain Veggie Fingers | Frozen Ready To Cook Snack" [ref=e149]
+                - button "ADD" [ref=e150]
+              - generic [ref=e151]:
+                - generic [ref=e152]: ₹102
+                - generic [ref=e153]: ₹175
+              - generic [ref=e155]:
+                - generic [ref=e156]: ₹73
+                - generic [ref=e157]: "OFF"
+              - generic [ref=e159]: McCain Veggie Fingers | Frozen Ready To Cook Snack
+              - generic [ref=e160]: 1 pack (400 g)
+          - link "McCain Variety Pack | No Added Preservatives ADD ₹164 ₹180 ₹16 OFF McCain Variety Pack | No Added Preservatives 1 pack (550 g)" [ref=e161] [cursor=pointer]:
+            - /url: /pn/mccain-variety-pack-no-added-preservatives/pvid/442e670e-111f-48ee-8aea-84b26a4ff62d
+            - generic [ref=e162]:
+              - generic [ref=e164]:
+                - img "McCain Variety Pack | No Added Preservatives" [ref=e165]
+                - button "ADD" [ref=e166]
+              - generic [ref=e167]:
+                - generic [ref=e168]: ₹164
+                - generic [ref=e169]: ₹180
+              - generic [ref=e171]:
+                - generic [ref=e172]: ₹16
+                - generic [ref=e173]: "OFF"
+              - generic [ref=e175]: McCain Variety Pack | No Added Preservatives
+              - generic [ref=e176]: 1 pack (550 g)
+          - link "McCain Potato Cheese Shotz | Party Snack ADD ₹130 ₹165 ₹35 OFF McCain Potato Cheese Shotz | Party Snack 1 pack (250 g)" [ref=e177] [cursor=pointer]:
+            - /url: /pn/mccain-potato-cheese-shotz-party-snack/pvid/44293b0e-dacd-4706-833f-7003aa212fec
+            - generic [ref=e178]:
+              - generic [ref=e180]:
+                - img "McCain Potato Cheese Shotz | Party Snack" [ref=e181]
+                - button "ADD" [ref=e182]
+              - generic [ref=e183]:
+                - generic [ref=e184]: ₹130
+                - generic [ref=e185]: ₹165
+              - generic [ref=e187]:
+                - generic [ref=e188]: ₹35
+                - generic [ref=e189]: "OFF"
+              - generic [ref=e191]: McCain Potato Cheese Shotz | Party Snack
+              - generic [ref=e192]: 1 pack (250 g)
+          - link "McCain Chilli Garlic Potato Bites | Party Snack ADD ₹200 ₹267 ₹67 OFF McCain Chilli Garlic Potato Bites | Party Snack 1 pack (700 g or 840 g)" [ref=e193] [cursor=pointer]:
+            - /url: /pn/mccain-chilli-garlic-potato-bites-party-snack/pvid/55e4cb09-71eb-445d-8c1c-6d0f4509b266
+            - generic [ref=e194]:
+              - generic [ref=e196]:
+                - img "McCain Chilli Garlic Potato Bites | Party Snack" [ref=e197]
+                - button "ADD" [ref=e198]
+              - generic [ref=e199]:
+                - generic [ref=e200]: ₹200
+                - generic [ref=e201]: ₹267
+              - generic [ref=e203]:
+                - generic [ref=e204]: ₹67
+                - generic [ref=e205]: "OFF"
+              - generic [ref=e207]: McCain Chilli Garlic Potato Bites | Party Snack
+              - generic [ref=e208]: 1 pack (700 g or 840 g)
+          - link "McCain Masala French Fries | Hot & Spicy | Spicy & Crispy ADD ₹135 ₹175 ₹40 OFF McCain Masala French Fries | Hot & Spicy | Spicy & Crispy 1 pack (420 g)" [ref=e209] [cursor=pointer]:
+            - /url: /pn/mccain-masala-french-fries-hot-spicy-spicy-crispy/pvid/6af9e54a-1511-4063-840f-5407f45773b4
+            - generic [ref=e210]:
+              - generic [ref=e212]:
+                - img "McCain Masala French Fries | Hot & Spicy | Spicy & Crispy" [ref=e213]
+                - button "ADD" [ref=e214]
+              - generic [ref=e215]:
+                - generic [ref=e216]: ₹135
+                - generic [ref=e217]: ₹175
+              - generic [ref=e219]:
+                - generic [ref=e220]: ₹40
+                - generic [ref=e221]: "OFF"
+              - generic [ref=e223]: McCain Masala French Fries | Hot & Spicy | Spicy & Crispy
+              - generic [ref=e224]: 1 pack (420 g)
+          - link "McCain Mexican Hot &Tangy Zig Zag Fries ADD ₹99 ₹159 ₹60 OFF McCain Mexican Hot &Tangy Zig Zag Fries 1 pack (400 g)" [ref=e225] [cursor=pointer]:
+            - /url: /pn/mccain-mexican-hot-tangy-zig-zag-fries/pvid/3acf4521-2eef-4a0a-8e9e-df3ca5004c50
+            - generic [ref=e226]:
+              - generic [ref=e228]:
+                - img "McCain Mexican Hot &Tangy Zig Zag Fries" [ref=e229]
+                - button "ADD" [ref=e230]
+              - generic [ref=e231]:
+                - generic [ref=e232]: ₹99
+                - generic [ref=e233]: ₹159
+              - generic [ref=e235]:
+                - generic [ref=e236]: ₹60
+                - generic [ref=e237]: "OFF"
+              - generic [ref=e239]: McCain Mexican Hot &Tangy Zig Zag Fries
+              - generic [ref=e240]: 1 pack (400 g)
+        - generic [ref=e241]:
+          - link "McCain Cheese Corn Mini Samosa | Crispy Snack ADD ₹73 ₹155 ₹82 OFF McCain Cheese Corn Mini Samosa | Crispy Snack 1 pack (240 g)" [ref=e242] [cursor=pointer]:
+            - /url: /pn/mccain-cheese-corn-mini-samosa-crispy-snack/pvid/7161292b-a7ef-4be1-8130-03e7fd4ab405
+            - generic [ref=e243]:
+              - generic [ref=e245]:
+                - img "McCain Cheese Corn Mini Samosa | Crispy Snack" [ref=e246]
+                - button "ADD" [ref=e247]
+              - generic [ref=e248]:
+                - generic [ref=e249]: ₹73
+                - generic [ref=e250]: ₹155
+              - generic [ref=e252]:
+                - generic [ref=e253]: ₹82
+                - generic [ref=e254]: "OFF"
+              - generic [ref=e256]: McCain Cheese Corn Mini Samosa | Crispy Snack
+              - generic [ref=e257]: 1 pack (240 g)
+          - link "McCain Super Wedges | Frozen Seasoned Potato Wedges ADD ₹139 ₹170 ₹31 OFF McCain Super Wedges | Frozen Seasoned Potato Wedges 1 pack (400 g)" [ref=e258] [cursor=pointer]:
+            - /url: /pn/mccain-super-wedges-frozen-seasoned-potato-wedges/pvid/9b1cc619-a34d-4f84-83f7-bcf183f6f753
+            - generic [ref=e259]:
+              - generic [ref=e261]:
+                - img "McCain Super Wedges | Frozen Seasoned Potato Wedges" [ref=e262]
+                - button "ADD" [ref=e263]
+              - generic [ref=e264]:
+                - generic [ref=e265]: ₹139
+                - generic [ref=e266]: ₹170
+              - generic [ref=e268]:
+                - generic [ref=e269]: ₹31
+                - generic [ref=e270]: "OFF"
+              - generic [ref=e272]: McCain Super Wedges | Frozen Seasoned Potato Wedges
+              - generic [ref=e273]: 1 pack (400 g)
+          - link "McCain Smiles | Crispy Potato Snacks | No Added Preservatives ADD ₹198 ₹248 ₹50 OFF McCain Smiles | Crispy Potato Snacks | No Added Preservatives 1 pack (750 g)" [ref=e274] [cursor=pointer]:
+            - /url: /pn/mccain-smiles-crispy-potato-snacks-no-added-preservatives/pvid/f1fa1dcf-7d9f-4a22-be84-53a4fc95578f
+            - generic [ref=e275]:
+              - generic [ref=e277]:
+                - img "McCain Smiles | Crispy Potato Snacks | No Added Preservatives" [ref=e278]
+                - button "ADD" [ref=e279]
+              - generic [ref=e280]:
+                - generic [ref=e281]: ₹198
+                - generic [ref=e282]: ₹248
+              - generic [ref=e284]:
+                - generic [ref=e285]: ₹50
+                - generic [ref=e286]: "OFF"
+              - generic [ref=e288]: McCain Smiles | Crispy Potato Snacks | No Added Preservatives
+              - generic [ref=e289]: 1 pack (750 g)
+          - link "McCain Cheesy Pizza Finger | Ready To Cook Snack ADD ₹154 ₹199 ₹45 OFF McCain Cheesy Pizza Finger | Ready To Cook Snack 1 pack (250 g)" [ref=e290] [cursor=pointer]:
+            - /url: /pn/mccain-cheesy-pizza-finger-ready-to-cook-snack/pvid/5c66c200-5aa1-4d6e-b911-605239acecc5
+            - generic [ref=e291]:
+              - generic [ref=e293]:
+                - img "McCain Cheesy Pizza Finger | Ready To Cook Snack" [ref=e294]
+                - button "ADD" [ref=e295]
+              - generic [ref=e296]:
+                - generic [ref=e297]: ₹154
+                - generic [ref=e298]: ₹199
+              - generic [ref=e300]:
+                - generic [ref=e301]: ₹45
+                - generic [ref=e302]: "OFF"
+              - generic [ref=e304]: McCain Cheesy Pizza Finger | Ready To Cook Snack
+              - generic [ref=e305]: 1 pack (250 g)
+          - link "McCain American Herb & Garlic Zig Zag Fries ADD ₹101 ₹170 ₹69 OFF McCain American Herb & Garlic Zig Zag Fries 1 pack (400 g)" [ref=e306] [cursor=pointer]:
+            - /url: /pn/mccain-american-herb-garlic-zig-zag-fries/pvid/4789527a-9046-42dd-ab52-10b1dde5c2b6
+            - generic [ref=e307]:
+              - generic [ref=e309]:
+                - img "McCain American Herb & Garlic Zig Zag Fries" [ref=e310]
+                - button "ADD" [ref=e311]
+              - generic [ref=e312]:
+                - generic [ref=e313]: ₹101
+                - generic [ref=e314]: ₹170
+              - generic [ref=e316]:
+                - generic [ref=e317]: ₹69
+                - generic [ref=e318]: "OFF"
+              - generic [ref=e320]: McCain American Herb & Garlic Zig Zag Fries
+              - generic [ref=e321]: 1 pack (400 g)
+          - link "McCain Chilli Cheesy Nuggets | Frozen Ready To Cook ADD ₹223 ₹265 ₹42 OFF McCain Chilli Cheesy Nuggets | Frozen Ready To Cook 1 pack (400 g)" [ref=e322] [cursor=pointer]:
+            - /url: /pn/mccain-chilli-cheesy-nuggets-frozen-ready-to-cook/pvid/467b6865-8539-4d2d-8c89-f4c612aa1f6d
+            - generic [ref=e323]:
+              - generic [ref=e325]:
+                - img "McCain Chilli Cheesy Nuggets | Frozen Ready To Cook" [ref=e326]
+                - button "ADD" [ref=e327]
+              - generic [ref=e328]:
+                - generic [ref=e329]: ₹223
+                - generic [ref=e330]: ₹265
+              - generic [ref=e332]:
+                - generic [ref=e333]: ₹42
+                - generic [ref=e334]: "OFF"
+              - generic [ref=e336]: McCain Chilli Cheesy Nuggets | Frozen Ready To Cook
+              - generic [ref=e337]: 1 pack (400 g)
+        - link "McCain" [ref=e339] [cursor=pointer]:
+          - /url: /uncl/mccain/8bd1b915-20a0-43ee-a4b0-e3138fe21539
+          - img "6f54d212-325e-4f2f-ac2c-919938b40a7b" [ref=e341]
+    - region "Notifications alt+T"
+  - alert [ref=e342]
+```
